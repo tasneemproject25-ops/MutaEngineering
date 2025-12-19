@@ -1,0 +1,83 @@
+﻿@{
+    Layout = null;
+    ViewData["Title"] = "Security Module";
+}
+
+<h2>Security Module</h2>
+
+<p>
+    This page presents the security features and considerations applied to the system
+    as part of the graduation project security enhancement.
+</p>
+
+<hr />
+
+<h3>Authentication</h3>
+<p>
+    The system uses secure authentication mechanisms to verify user identities.
+    User passwords are protected using hashing techniques to prevent unauthorized access.
+    ASP.NET Identity framework is utilized to manage authentication securely.
+</p>
+
+<h3>Authorization</h3>
+<p>
+    Role-Based Access Control (RBAC) is implemented to restrict system access based on user roles
+    such as Administrator and Regular User. This ensures that sensitive functionalities are only
+    accessible to authorized users.
+</p>
+
+<h3>Session Management</h3>
+<p>
+    User sessions are securely managed to prevent unauthorized access.
+    Sessions are terminated after logout or a period of inactivity to reduce security risks.
+</p>
+
+<h3>Account Lockout Policy</h3>
+<p>
+    An account lockout policy is applied after multiple failed login attempts.
+    This helps protect the system against brute-force and password-guessing attacks.
+</p>
+
+<h3>Input Validation</h3>
+<p>
+    All user inputs are validated to ensure that only correct and safe data is accepted.
+    This helps prevent malicious input and protects against common web vulnerabilities.
+</p>
+
+<h3>Web Application Security</h3>
+<p>
+    The system is protected against common web attacks such as SQL Injection,
+    Cross-Site Scripting (XSS), and Cross-Site Request Forgery (CSRF) by using
+    built-in ASP.NET MVC security features.
+</p>
+
+<h3>Secure Error Handling</h3>
+<p>
+    The application avoids exposing sensitive system information by displaying
+    generic error messages to users and handling errors securely.
+</p>
+
+<h3>Logging and Monitoring</h3>
+<p>
+    User activities such as login and logout are monitored to enhance system security
+    and detect suspicious behavior. A logging view was added to demonstrate this feature.
+</p>
+
+<h3>Principle of Least Privilege</h3>
+<p>
+    Users are granted the minimum level of access required to perform their tasks.
+    This reduces the impact of potential security breaches.
+</p>
+
+<h3>Security Testing</h3>
+<p>
+    Basic security testing was performed to ensure that the system operates correctly
+    after the security enhancements were added.
+</p>
+
+<hr />
+
+<p>
+    <strong>Note:</strong> These security enhancements focus on improving system reliability
+    and demonstrating security awareness without modifying the core application logic.
+</p>
