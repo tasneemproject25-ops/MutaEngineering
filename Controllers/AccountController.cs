@@ -8,7 +8,7 @@ using MutaEngineering.Models;
 using MutaEngineering.ViewModels; // LoginViewModel / RegisterViewModel
 using BCrypt.Net;
 
-namespace MutaEngineering.Controllers
+namespace MutaEngineering.Controllers //test
 {
     public class AccountController : Controller
     {
